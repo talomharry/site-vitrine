@@ -1,0 +1,315 @@
+/* ==========================================================
+   VARIABLES & RESET
+   ========================================================== */
+   :root {
+    --primary: #b5476b;
+    --primary-dark: #8f3554;
+    --dark: #2b2b33;
+    --grey: #6b6b76;
+    --light-bg: #faf6f7;
+    --white: #ffffff;
+    --radius: 12px;
+    --shadow: 0 8px 24px rgba(0,0,0,0.08);
+  }
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: var(--dark);
+    line-height: 1.6;
+    background: var(--white);
+  }
+  
+  .container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+  
+  a { text-decoration: none; color: inherit; }
+  ul { list-style: none; }
+  img { max-width: 100%; display: block; }
+  
+  /* ==========================================================
+     BOUTONS
+     ========================================================== */
+  .btn {
+    display: inline-block;
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .btn-primary {
+    background: var(--primary);
+    color: var(--white);
+  }
+  .btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+  }
+  .btn-block { width: 100%; }
+  
+  /* ==========================================================
+     EN-TÊTE / NAVIGATION
+     ========================================================== */
+  .site-header {
+    position: sticky;
+    top: 0;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    z-index: 100;
+  }
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 0;
+  }
+  .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--dark);
+  }
+  .logo span { color: var(--primary); }
+  
+  .logo_image{
+    max-width: 50px; 
+    display: block;
+  }
+  .main-nav ul { display: flex; gap: 32px; }
+  .main-nav a {
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 4px;
+  }
+  .main-nav a:hover { color: var(--primary); }
+  
+  .burger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  .burger span {
+    width: 26px;
+    height: 3px;
+    background: var(--dark);
+    border-radius: 2px;
+  }
+  
+  /* ==========================================================
+     HERO
+     ========================================================== */
+  .hero {
+    background: linear-gradient(135deg, #0F172A, #8B5CF6);
+    padding: 100px 0;
+  }
+  .hero-inner { max-width: 640px; }
+  .hero h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #ffffff;
+  }
+  .hero h1 span { color: var(--primary);
+  color: orange; 
+}
+  .hero p {
+    color: var(--white);
+    margin-bottom: 30px;
+    font-size: 1.05rem;
+  }
+  
+  /* ==========================================================
+     SECTIONS GÉNÉRIQUES
+     ========================================================== */
+  .section { padding: 90px 0; }
+  .section-alt { background: var(--light-bg); }
+  
+  .section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  .section-subtitle {
+    text-align: center;
+    color: var(--grey);
+    margin-bottom: 50px;
+  }
+  
+  /* ==========================================================
+     CARTES SERVICES (FLEXBOX)
+     ========================================================== */
+  .cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+    justify-content: center;
+  }
+  .card {
+    background: var(--white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 32px 24px;
+    flex: 1 1 240px;
+    max-width: 260px;
+    text-align: center;
+    transition: transform .25s ease;
+  }
+  .card:hover { transform: translateY(-6px); }
+  .card-icon { font-size: 2.2rem; margin-bottom: 14px; }
+  .card h3 { margin-bottom: 10px; }
+  .card p { color: var(--grey); font-size: .95rem; margin-bottom: 8px; }
+  .price { color: var(--primary); font-weight: 700; }
+  
+  /* ==========================================================
+     GALERIE (CSS GRID)
+     ========================================================== */
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .produit{
+    height: 100px;
+    width: 80px;
+  }
+  .gallery-item {
+    height: 180px;
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(0,0,0,.55);
+    font-weight: 600;
+  }
+  .note {
+    text-align: center;
+    margin-top: 24px;
+    color: var(--grey);
+    font-size: .9rem;
+  }
+  .note code {
+    background: #eee;
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+  
+  /* ==========================================================
+     TÉMOIGNAGES
+     ========================================================== */
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(33, 1fr);
+    gap: 24px;
+  }
+  .testimonial {
+    background: var(--white);
+    border-left: 4px solid var(--grey);
+    padding: 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .testimonial p { font-style: italic; margin-bottom: 12px; }
+  .testimonial cite { color: var(--primary); font-weight: 600; }
+  
+  /* ==========================================================
+     CONTACT
+     ========================================================== */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 60px;
+    align-items: start;
+  }
+  .info-list { margin-top: 20px; }
+  .info-list li { margin-bottom: 12px; color: var(--grey); }
+  
+  .contact-form {
+    background: var(--white);
+    padding: 32px;
+    border-radius: var(--grey);
+    box-shadow: var(--shadow);
+  }
+  .form-group { margin-bottom: 18px; }
+  .form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: .92rem;
+  }
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: .95rem;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: var(--grey);
+  }
+  .form-group.invalid input,
+  .form-group.invalid textarea { border-color: #d9483c; }
+  .error-msg {
+    display: block;
+    color: #d9483c;
+    font-size: .82rem;
+    margin-top: 4px;
+    min-height: 16px;
+  }
+  .form-success {
+    margin-top: 14px;
+    color: #1e8e3e;
+    font-weight: 600;
+    text-align: center;
+  }
+  
+  /* ==========================================================
+     PIED DE PAGE
+     ========================================================== */
+  .site-footer {
+    background: var(--dark);
+    color: #ccc;
+    text-align: center;
+    padding: 30px 0;
+    font-size: .9rem;
+  }
+  
+  /* ==========================================================
+     RESPONSIVE
+     ========================================================== */
+  @media (max-width: 860px) {
+    .contact-grid { grid-template-columns: 1fr; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  
+  @media (max-width: 700px) {
+    .burger { display: flex; }
+    .main-nav {
+      position: absolute;
+      top: 100%; left: 0; right: 0;
+      background: var(--white);
+      box-shadow: var(--shadow);
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .3s ease;
+    }
+    .main-nav.open { max-height: 300px; }
+    .main-nav ul { flex-direction: column; padding: 20px 24px; gap: 18px; }
+    .hero { padding: 60px 0; }
+    .hero h1 { font-size: 2rem; }
+    .gallery-grid { grid-template-columns: 1fr; }
+  }
+  

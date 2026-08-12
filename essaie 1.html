@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les bons plans d'Enzo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== EN-TÊTE / NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#accueil" class="logo">Brocante <span>Informatique</span></a>
+
+      <nav class="main-nav" id="main-nav">
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="#avis">Avis</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== SECTION HERO ===== -->
+  <section id="accueil" class="hero">
+    <div class="container hero-inner">
+      <h1>Venez profiter de nos produits <br>chez <span> les bons plans D'Enzo</span></h1>
+      <p>Appareils Electroniques,Appareils Electro menagers,Dépannage tout ça chez les bons plans d'Enzo</p>
+      <a href="#contact" class="btn btn-primary">Prendre rendez-vous</a>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title">Nos services</h2>
+      <p class="section-subtitle">Vente et Dépannage Appareils électronique et ménagers à bas prix </p>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-icon">💻</div>
+          <h3>Ordinateur </h3>
+          <p>Des Ordinateurs à bas prix et une garantie de 05 ans</p>
+          <p class="price">À partir de 80000fcfa-500000fcfa.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">📱</div>
+          <h3>Les téléphones portables</h3>
+          <p>Les téléphones portables de plusieurs marques telles que: Apple,Samsung,Xiaomi,et Google.</p>
+          <p class="price">À partir de 40000fcfa-800000fcfa</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">⌚</div>
+          <h3>Les montres connectés </h3>
+          <p>Les montres connectées adaptées à tous .</p>
+          <p class="price">À partir de 10 000 FCFA</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🛠️</div>
+          <h3> Dépannage </h3>
+          <p> Nous dépannons tout vos outils electronique à moindre cout avec une précision chiruugicale.</p>
+          <p class="price">À partir de 5 000 FCFA</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERIE ===== -->
+  <section id="galerie" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Notre galerie</h2>
+      <p class="section-subtitle">Un aperçu de nos réalisations</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" style="background:linear-gradient(135deg,#0B0F19,#1E293B);"><img src="images/ordinateur.jfif"></div>
+        <div class="gallery-item" style="background:linear-gradient(135deg,#121212,#00FF66);"><img src="images/téléphone.jfif" class="produits"> </div>
+        <div class="gallery-item" style="background:linear-gradient(135deg,#0F172A,#8B5CF6);"><img src="images/montre connectée.webp"></div>
+        <div class="gallery-item" style="background:linear-gradient(135deg,#FFFFFF,#F1F5F9);"><img src="images/réparation.jfif"></div>
+       
+      </div>
+      <p class="note">💡 Remplacez ces blocs de couleur par vos propres photos (balise &lt;img&gt;) dans le dossier <code>images/</code>.</p>
+    </div>
+  </section>
+
+  <!-- ===== AVIS CLIENTS ===== -->
+  <section id="avis" class="section">
+    <div class="container">
+      <h2 class="section-title">Ce que disent nos clientes</h2>
+
+      <div class="testimonials-grid">
+        <blockquote class="testimonial">
+          <p>« Un accueil chaleureux et un résultat toujours à la hauteur. Je recommande vivement ! »</p>
+          <cite>— Aïcha N.</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>« L'équipe est très professionnelle, mon  téléphone a été reparé tres vite  franchement ⭐⭐⭐⭐⭐. »</p>
+          <cite>— Solange T.</cite>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>« Prix raisonnables et Travaille impeccable. Ma brocante préférées  à Bafoussam. »</p>
+          <cite>— Talom Harry.</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2 class="section-title" style="text-align:left">Contactez-nous</h2>
+        <p>Une question, une envie de rendez-vous ? Écrivez-nous, nous répondons rapidement.</p>
+        <ul class="info-list">
+          <li>📍 Quartier Tamdja, Bafoussam</li>
+          <li>📞 +237 6 58 52 33 91</li>
+          <li>✉️ lesbonsplansd'enzo.cm</li>
+          <li>🕐 Lun - Sam : 8h - 21h</li>
+        </ul>
+      </div>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom" required minlength="3">
+          <span class="error-msg" id="err-nom"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="telephone">Téléphone</label>
+          <input type="tel" id="telephone" name="telephone" placeholder="6XX XX XX XX" required pattern="^[0-9+ ]{8,15}$">
+          <span class="error-msg" id="err-telephone"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="vous@exemple.com" required>
+          <span class="error-msg" id="err-email"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Votre message..." required minlength="10"></textarea>
+          <span class="error-msg" id="err-message"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Envoyer le message</button>
+        <p id="form-success" class="form-success"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== PIED DE PAGE ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Salon Élégance — Tous droits réservés.</p>
+      <p>Projet réalisé dans le cadre de la formation Développement Web — Bafoussam.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
